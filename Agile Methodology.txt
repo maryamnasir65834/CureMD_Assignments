@@ -1,0 +1,42 @@
+Agile Methodology
+Agile is an iterative and incremental approach to software development and project management in which a product is developed in small, manageable increments rather than delivering the entire product at once.
+
+It emphasizes continuous delivery, customer collaboration, adaptability, teamwork, and regular feedback.
+
+Instead of planning every detail at the beginning, Agile allows teams to adjust requirements throughout the development lifecycle.
+1. Core concept of Agile
+Suppose a team is developing a Hospital Management System with the following modules:
+- Patient Registration
+- Appointment Scheduling
+- Electronic Health Records
+- Billing
+- Reporting
+In traditional development, the customer might receive the complete system after six months.
+
+In Agile, the team develops and delivers functional modules incrementally, collects feedback, and makes improvements throughout development.
+Traditional vs. Agile development
+Traditional development (Waterfall)
+Agile development
+2. Four core values of Agile
+The Agile Manifesto was introduced in 2001 and defines four fundamental values.
+Agile prioritizes	Over
+Individuals and interactions	Processes and tools
+Working software	Comprehensive documentation
+Customer collaboration	Contract negotiation
+Responding to change	Following a plan
+
+The items on the right are still valuable, but Agile places greater importance on the items on the left.
+3. Twelve principles of Agile
+1. Satisfy customers through early and continuous delivery of valuable software.
+2. Welcome changing requirements, even late in development.
+3. Deliver working software frequently.
+4. Encourage daily collaboration between business stakeholders and developers.
+5. Build projects around motivated individuals and trust them.
+6. Prefer direct communication for sharing information.
+7. Measure progress primarily through working software.
+8. Maintain a sustainable development pace.
+9. Focus on technical excellence and good design.
+10. Keep solutions simple and minimize unnecessary work.
+11. Encourage self-organizing teams.
+12. Regularly reflect on performance and improve working practices.
+4. Agile software development lifecycle

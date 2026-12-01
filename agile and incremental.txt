@@ -1,0 +1,80 @@
+
+difference between agile and incremental
+Incremental development is a software development approach in which a system is built and delivered in smaller, functional pieces.
+
+Agile is a broader development philosophy that emphasizes flexibility, continuous feedback, collaboration, and adapting to changing requirements.
+
+Aspect
+
+Incremental
+
+Agile
+
+Focus
+
+Delivering software in smaller parts
+
+Adapting to change and delivering value continuously
+
+Requirements
+
+Can be predefined upfront
+
+Can evolve throughout development
+
+Planning
+
+Can follow a fixed plan
+
+Continuous and adaptive
+
+Customer feedback
+
+Not necessarily continuous
+
+Frequent and encouraged
+
+Changes
+
+May be restricted
+
+Welcomed throughout development
+
+Development approach
+
+Incremental
+
+Typically iterative and incremental
+
+Example
+Consider developing an e-commerce application.
+
+Incremental development:
+
+Increment 1: User authentication
+
+Increment 2: Product catalog
+
+Increment 3: Shopping cart
+
+Increment 4: Payment system
+
+Each increment adds new functionality according to a development plan.
+
+Agile development:
+
+The same functionality is delivered incrementally, but customer feedback may lead to modifying authentication, improving the product catalog, or reprioritizing payment functionality during development.
+
+Key difference
+Incremental: Build the system piece by piece.
+
+Iterative: Improve the system through repeated refinement.
+
+Agile: Typically combines incremental delivery and iterative refinement with continuous feedback and adaptability.
+
+Incremental development can exist without Agile. Agile typically incorporates incremental development, but is not limited to it.
+
+
+
+
+

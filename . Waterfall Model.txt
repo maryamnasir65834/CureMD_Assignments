@@ -1,0 +1,76 @@
+. Waterfall Model
+In the Waterfall model, software is developed step by step. Each phase must be completed before starting the next phase.
+
+Flow: Requirements → Design → Development → Testing → Deployment → Maintenance
+
+Example: Developing a calculator application where all requirements are already clear.
+- Best for small projects with fixed requirements.
+- Difficult to make changes once a phase is completed.
+- Requires extensive documentation.
+2. Incremental Model
+In the Incremental model, software is developed and delivered in small parts. Each new release adds more functionality to the existing software.
+
+Example: Developing a hospital management system.
+- Increment 1: Patient registration.
+- Increment 2: Appointment scheduling.
+- Increment 3: Billing.
+- Increment 4: Reporting.
+Each increment goes through its own development and testing phases.
+
+Best for: Projects where requirements are known but software needs to be delivered in parts.
+3. V-Model
+The V-Model is similar to the Waterfall model, but testing is planned alongside each development phase.
+
+- Verification: Are we building the software correctly?
+- Validation: Are we building the right software?
+Example: Developing medical software where proper testing and reliability are essential.
+
+Best for: Projects with clear requirements and strict quality standards.
+4. Agile Model (Important)
+In the Agile model, software is developed in small iterations, commonly called sprints in Scrum. Each sprint usually lasts one to three weeks.
+
+Development, testing and customer feedback occur continuously.
+
+Example: Developing an online shopping application.
+- Sprint 1: Login and registration.
+- Sprint 2: Product listing.
+- Sprint 3: Shopping cart.
+- Sprint 4: Payment system.
+After each sprint, working functionality can be demonstrated to the customer. Customer feedback can be incorporated into future sprints.
+
+Best for: Projects where requirements frequently change and fast delivery is needed.
+5. Spiral Model
+The Spiral model focuses on identifying and reducing risks before proceeding with development.
+
+Software is developed through repeated cycles, each involving:
+1. Planning.
+2. Risk analysis.
+3. Development and testing.
+4. Evaluation.
+Example: Developing a banking application where security, financial and technical risks must be carefully evaluated.
+
+Best for: Large, complex and high-risk projects.
+6. Prototyping Model
+In the Prototyping model, developers first create a sample or rough version of the software and show it to the customer.
+
+The customer provides feedback, and the prototype is improved repeatedly until the requirements become clear. The final software is then developed.
+
+Example: Creating a sample hospital dashboard to understand what information doctors want to see before developing the actual dashboard.
+
+Best for: Projects where customer requirements are unclear.
+Quick comparison
+Model	Main concept	Best suited for
+Waterfall	Step-by-step development	Fixed requirements
+Incremental	Deliver software in parts	Gradual delivery
+V-Model	Development with parallel test planning	Strict quality standards
+Agile	Short iterations and continuous feedback	Changing requirements
+Spiral	Risk analysis in every cycle	High-risk projects
+Prototyping	Build a sample before the final product	Unclear requirements
+
+Easy way to remember:
+- Waterfall — Step by step.
+- Incremental — Part by part.
+- V-Model — Testing-focused.
+- Agile — Flexible and fast.
+- Spiral — Risk-focused.
+- Prototyping — Sample first.

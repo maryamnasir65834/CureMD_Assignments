@@ -1,0 +1,147 @@
+
+V-Model in SDLC
+The V-Model (Verification and Validation Model) is a software development life cycle (SDLC) model in which each development phase has a corresponding testing phase.
+
+It is an extension of the Waterfall Model, but instead of planning testing after development, testing activities are planned alongside each development phase.
+
+It is called the V-Model because its phases form a V-shaped structure, with coding connecting the verification and validation phases.
+
+1. Structure of the V-Model
+
+↓ Development
+↑ Testing
+┄ Corresponding phases
+The V-Model consists of three main parts:
+
+Verification: Left side of the V.
+
+Coding: Bottom of the V.
+
+Validation: Right side of the V.
+
+2. Verification phase (left side)
+Verification ensures that the software is being designed according to the specified requirements. It primarily involves reviewing documents, requirements and designs.
+
+Verification answers: "Are we building the product right?"
+
+A. Requirement Analysis
+Business and user requirements are collected and analyzed to understand what the customer wants from the software.
+
+Acceptance test cases are planned during this phase.
+
+B. System Design
+The overall system is designed, including its functionality, hardware, software and technical requirements.
+
+System test cases are planned during this phase.
+
+C. Architectural Design (High-Level Design)
+The system is divided into different modules, and communication between these modules is defined.
+
+Integration test cases are planned during this phase.
+
+D. Module Design (Low-Level Design)
+The internal logic of individual modules, functions, classes and algorithms is designed.
+
+Unit test cases are planned during this phase.
+
+3. Coding phase (bottom of the V)
+In this phase, developers convert the approved designs into actual source code using suitable programming languages and technologies.
+
+Coding acts as a bridge between verification and validation.
+
+4. Validation phase (right side)
+Validation involves executing the developed software to ensure that it works correctly and satisfies user requirements.
+
+Validation answers: "Are we building the right product?"
+
+A. Unit Testing
+Individual functions, classes or modules are tested independently to ensure they work correctly.
+
+It corresponds to Module Design.
+
+B. Integration Testing
+Multiple modules are combined and tested to ensure they communicate and work together correctly.
+
+It corresponds to Architectural Design.
+
+C. System Testing
+The complete software system is tested against the specified system requirements.
+
+It corresponds to System Design.
+
+D. Acceptance Testing
+The software is tested against business and user requirements to determine whether it is acceptable for delivery.
+
+It corresponds to Requirement Analysis.
+
+5. Example of the V-Model
+Consider developing an ATM system.
+
+Development phase
+
+Corresponding testing phase
+
+Requirement Analysis: Users must withdraw money.
+
+Acceptance Testing: Verify users can successfully withdraw money.
+
+System Design: Design the complete ATM system.
+
+System Testing: Test the complete ATM functionality.
+
+Architectural Design: Connect authentication, banking and transaction modules.
+
+Integration Testing: Verify communication between modules.
+
+Module Design: Design balance calculation and PIN validation functions.
+
+Unit Testing: Test individual functions.
+
+Coding: Implement the ATM software.
+
+Previously planned tests are executed against the implemented software.
+
+6. Verification vs. Validation
+Verification
+
+Validation
+
+Are we building the product right?
+
+Are we building the right product?
+
+Left side of the V
+
+Right side of the V
+
+Primarily static activities
+
+Primarily dynamic testing
+
+Reviews requirements and designs
+
+Tests executable software
+
+Detects requirement and design defects
+
+Detects functional and behavioral defects
+
+7. Advantages and disadvantages
+Advantages
+
+Disadvantages
+
+Testing is planned early.
+
+Difficult to accommodate changing requirements.
+
+Early identification of design defects.
+
+Less flexible than Agile models.
+
+Simple and systematic
+
+
+
+
+
